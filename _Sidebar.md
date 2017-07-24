@@ -1,1 +1,2 @@
-# Sidebar test
+- Rendering
+- Snippets
