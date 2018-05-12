@@ -1,1 +1,2 @@
-Welcome to the render_pipeline_cpp wiki!
+# Pages
+- [Tips and Common Mistakes](Tips-and-Common-Mistakes)
