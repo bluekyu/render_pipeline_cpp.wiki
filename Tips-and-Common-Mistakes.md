@@ -1,6 +1,6 @@
 # Models
 ## Asynchronous Model Loading
-Panda3D has BamCache for caching model files, shader files, etc.
+Panda3D has BamCache to cache model files, shader files, etc.
 However, BamCache has global lock, which may cause blocking.
 
 In Render Pipeline, some shaders are loaded with a little delay (~ 1 seconds).
